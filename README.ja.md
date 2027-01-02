@@ -34,7 +34,7 @@
 | スクリーンショット・スクロールキャプチャ・MP4/GIF 収録 | CleanShot X / Shottr / Snipaste / Kap / Xnip | 内蔵 —— 60fps スクロールキャプチャ、非破壊注釈、収録中の注釈に対応 |
 | クリップボード履歴と画面端の一時保管棚 | Paste / Maccy / PastePal / Yoink / Dropover | 内蔵 —— ローカル完結のクリップボード履歴 + 標準カード＆物干しロープ式の一時保管棚 |
 | オフライン OCR | TextSniper / OwlOCR / TRex / NormCap | 内蔵 —— Apple Vision によるオンデバイス OCR（段組み自動整形・QR コード認識対応） |
-| アプリ横断翻訳・画像内翻訳 | DeepL / PopClip / Mate Translate / Easydict / Pot | 内蔵 —— Apple 翻訳・Google・Youdao + オフライン英中辞書、BYOK で OpenAI / Claude / Gemini / DeepSeek に対応 |
+| アプリ横断翻訳・画像内翻訳 | DeepL / PopClip / Mate Translate / Easydict / Pot | 内蔵 — API キー不要ですぐ使える（Apple / Google / Youdao・オフライン辞書）、OpenAI / Claude / Gemini / DeepSeek 等の BYOK にも対応 |
 | 画面 → AI Agent への受け渡し | 手動ぼかし・保存・ウィンドウ切替 | **認証情報・メールアドレスのオフライン自動マスク + Claude・Cursor・ターミナルへのワンクリック クイック貼り付け** |
 
 ## 設計思想

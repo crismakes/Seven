@@ -34,7 +34,7 @@
 | Capturas, captura con desplazamiento y grabación MP4/GIF | CleanShot X / Shottr / Snipaste / Kap / Xnip | Integrado — captura con desplazamiento a 60fps, anotación no destructiva y anotación durante la grabación |
 | Historial del portapapeles y bandeja en el borde | Paste / Maccy / PastePal / Yoink / Dropover | Integrado — historial del portapapeles solo en local + bandeja en el borde estilo Tarjetas estándar y Cuerda de tender |
 | OCR sin conexión | TextSniper / OwlOCR / TRex / NormCap | Integrado — OCR local con Apple Vision, formato automático en varias columnas y códigos QR |
-| Traducción entre apps y sobre la imagen | DeepL / PopClip / Mate Translate / Easydict / Pot | Integrado — Traducción de Apple, Google, Youdao + diccionario inglés-chino sin conexión y BYOK con OpenAI, Claude, Gemini y DeepSeek |
+| Traducción entre apps y sobre la imagen | DeepL / PopClip / Mate Translate / Easydict / Pot | Integrado — sin API key, listo para usar (Apple, Google, Youdao y diccionario sin conexión), además de BYOK para OpenAI, Claude, Gemini y DeepSeek |
 | Pantalla → entrega a AI Agent | Difuminar, guardar y cambiar de ventana manualmente | **Ocultación automática sin conexión de credenciales y correos + Pegado rápido en 1 clic hacia Claude, Cursor o Terminal** |
 
 ## Filosofía

@@ -34,7 +34,7 @@
 | Screenshots, scrolling capture &amp; MP4/GIF recording | CleanShot X / Shottr / Snipaste / Kap / Xnip | Built in — 60fps scrolling capture, non-destructive annotations, annotate while recording |
 | Clipboard history &amp; screen-edge shelf | Paste / Maccy / PastePal / Yoink / Dropover | Built in — local-only clipboard history + Standard &amp; Clothesline edge shelf |
 | Offline OCR | TextSniper / OwlOCR / TRex / NormCap | Built in — on-device Apple Vision OCR with multi-column layout |
-| Cross-app &amp; in-place image translation | DeepL / PopClip / Mate Translate / Easydict / Pot | Built in — Apple, Google, Youdao + BYOK OpenAI, Claude, Gemini, DeepSeek |
+| Cross-app &amp; in-place image translation | DeepL / PopClip / Mate Translate / Easydict / Pot | Built in — no API key needed (Apple, Google, Youdao & offline dictionary), plus BYOK OpenAI, Claude, Gemini, DeepSeek |
 | Screen → AI Agent handoff | Manual blur, save, and switch windows | **Offline auto-redaction of credentials/emails + 1-click Quick Paste to Claude, Cursor, or Terminal** |
 
 ## Philosophy

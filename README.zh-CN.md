@@ -34,7 +34,7 @@
 | 截图、滚动长截图与录屏 | CleanShot X / iShot / Snipaste / Shottr / PixPin / Xnip | 内置 —— 60fps 滚动长截图、无损标注、录中标注并导出 MP4 / GIF |
 | 剪贴板历史与边缘暂存架 | Paste / PasteNow / Maccy / EcoPaste / Yoink / Dropover | 内置 —— 仅存本机的剪贴板历史 + 标准卡片 / 晾衣架式边缘暂存架 |
 | 本机离线 OCR | TextSniper / OwlOCR / TRex / NormCap | 内置 —— 基于 Apple Vision 离线识字，自动多栏排版与二维码识别 |
-| 划词、截图与原图翻译 | Bob / Easydict / Pot / DeepL / 欧路词典 / PopClip | 内置 —— Apple / Google / 有道 + 离线词典，自带 Key 接 OpenAI / Claude / Gemini / DeepSeek |
+| 划词、截图与原图翻译 | Bob / Easydict / Pot / DeepL / 欧路词典 / PopClip | 内置 —— 免 API Key 开箱即用（Apple / Google / 有道与离线词典），也支持自带 Key 接 OpenAI / Claude / Gemini / DeepSeek |
 | 屏幕内容 → AI Agent | 手动打码、保存再切窗口粘贴 | **本机离线自动打码敏感凭据/邮箱 + 工具栏一键 Quick Paste 贴进 Claude / Cursor / 终端** |
 
 ## 设计理念
