@@ -5,7 +5,13 @@
 <h1 align="center">Seven</h1>
 
 <p align="center">
-  <strong>A native macOS menu bar utility for AI translation, screenshot annotation, clipboard management, and on-device OCR.</strong>
+  <strong>One free, open-source native macOS menu bar app (~3.3 MB DMG) for screenshots, screen recording, on-device OCR, clipboard shelf, and AI translation.</strong>
+</p>
+
+<p align="center">
+  <a href="https://appseven.top">Website</a> ·
+  <a href="https://github.com/crismakes/Seven/releases/latest">Download Latest Release</a> ·
+  <a href="https://github.com/crismakes/Seven/issues">Report Bug / Request Feature</a>
 </p>
 
 <p align="center">
@@ -17,19 +23,35 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" /></a>
 </p>
 
-<h3 align="center"><a href="https://github.com/crismakes/Seven/releases/latest">Download Latest Release</a></h3>
-
-<p align="center">Signed &amp; Notarized by Apple · Auto-updates built in · Open source (MIT)</p>
-
 <p align="center">
   <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a>
 </p>
 
-## Philosophy
+<!-- Hero visual: swap with the 25s master MP4 once recorded -->
+<p align="center">
+  <img src="Docs/assets/demo-quick-paste.gif" width="800" alt="Seven quick capture and paste workflow" /><br />
+  <sub><b>Capture, auto-redact secrets offline, and send straight to your apps or AI agents</b> — signed &amp; notarized by Apple, built in native Swift.</sub>
+</p>
 
-Seven brings the everyday screen workflows that naturally connect—translation, screenshots, annotations, screen recording, pinning, clipboard, and OCR—into one **lightweight, clean, and restrained** native macOS app. The goal is not to make features more complex, but to make the most important ones **simpler and more effortless**.
+### Quick Install
 
-As AI grows more capable, many heavy, complex features are no longer needed. Seven focuses on capturing and organizing what is on your screen so you can hand text, screenshots, or video smoothly to **other apps or your AI Agent**, then get out of your way.
+```sh
+brew install --cask crismakes/tap/seven
+```
+
+Or download the Apple-notarized `.dmg` (~3.3 MB for Apple Silicon, ~3.9 MB for Intel) from [GitHub Releases](https://github.com/crismakes/Seven/releases/latest). Auto-updates included.
+
+### One lightweight Swift app instead of 4–5 menu bar tools
+
+| Everyday workflow | Typical Mac stack | Seven (Free · MIT) |
+| --- | --- | --- |
+| Screenshots, scrolling capture &amp; MP4/GIF recording | CleanShot X ($29) | Built in — 60fps scrolling capture, non-destructive annotations, annotate while recording |
+| Clipboard history &amp; screen-edge shelf | Paste ($30/yr) | Built in — local-only clipboard history + Standard &amp; Clothesline edge shelf |
+| Offline OCR | TextSniper ($8) | Built in — on-device Apple Vision OCR with multi-column layout |
+| Cross-app &amp; in-place image translation | DeepL / PopClip / paid wrappers | Built in — Apple, Google, Youdao + BYOK OpenAI, Claude, Gemini, DeepSeek |
+| Screen → AI Agent handoff | Manual blur + save + drag | **Offline auto-redaction of credentials/emails + 1-click Quick Paste to Claude, Cursor, or Terminal** |
+
+> Built in pure Swift &amp; SwiftUI. No subscriptions, no telemetry or crash uploads, and your clipboard &amp; OCR stay on your Mac. Seven focuses on capturing and organizing what is on your screen so you can hand text, screenshots, or video smoothly to other apps or your AI Agent, then get out of your way.
 
 ## Features
 
