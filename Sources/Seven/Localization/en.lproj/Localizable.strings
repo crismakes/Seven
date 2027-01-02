@@ -717,7 +717,7 @@
 "window" = "Window";
 "clearTranslationWhenOpeningWindow" = "Clear previous content when opening the window";
 "windowPosition" = "Window Position";
-"windowPositionDescription" = "Remember Last Position restores the previous location. Follow Pointer opens near the pointer and avoids selected text. Center on Pointer’s Display opens in the center of that display’s available area.";
+"windowPositionDescription" = "Remember Last Position restores the previous location. Follow Pointer opens near the pointer and avoids selected text. Center on Pointer’s Display opens horizontally centered in the upper area of that display’s available space.";
 "youCanTranslateUpTo20000" = "You can translate up to 20,000 characters at a time.";
 "youdao.unavailable" = "Youdao Translate is temporarily unavailable (error %1$@).";
 "youdaoSpeech" = "Youdao Speech";

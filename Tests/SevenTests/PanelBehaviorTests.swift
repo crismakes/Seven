@@ -169,13 +169,28 @@ final class PanelBehaviorTests: XCTestCase {
 
     func testCenteredPanelPreservesItsWidthAndAdaptiveHeight() {
         let visible = NSRect(x: -1_420, y: 175, width: 1_400, height: 773)
+        let usable = visible.insetBy(dx: 12, dy: 12)
+        let expectedTop = usable.maxY - usable.height * 0.2
         for height in [CGFloat(260), 520] {
             let size = NSSize(width: 536, height: height)
             let frame = PanelGeometry.centeredFrame(size: size, within: visible)
             XCTAssertEqual(frame.size, size)
-            XCTAssertEqual(frame.midX, visible.midX)
-            XCTAssertEqual(frame.midY, visible.midY)
+            XCTAssertEqual(frame.midX, visible.midX, accuracy: 0.001)
+            XCTAssertEqual(frame.maxY, expectedTop, accuracy: 0.001)
+            XCTAssertTrue(usable.contains(frame))
         }
+    }
+
+    func testCenteredPanelShiftsUpwardWhenTallContentExceedsLowerSpace() {
+        let visible = NSRect(x: 0, y: 0, width: 1_200, height: 800)
+        let usable = visible.insetBy(dx: 12, dy: 12)
+        let size = NSSize(width: 480, height: 700)
+        let frame = PanelGeometry.centeredFrame(size: size, within: visible)
+        XCTAssertEqual(frame.size, size)
+        XCTAssertEqual(frame.midX, visible.midX, accuracy: 0.001)
+        XCTAssertEqual(frame.minY, usable.minY, accuracy: 0.001)
+        XCTAssertGreaterThan(frame.maxY, usable.maxY - usable.height * 0.2)
+        XCTAssertTrue(usable.contains(frame))
     }
 
     func testCenteredPanelClampsOversizeWindowInsideVisibleFrame() {

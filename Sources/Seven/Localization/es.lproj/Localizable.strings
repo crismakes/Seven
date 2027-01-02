@@ -717,7 +717,7 @@
 "window" = "Ventana";
 "clearTranslationWhenOpeningWindow" = "Borrar el contenido anterior al abrir la ventana";
 "windowPosition" = "Posición de la ventana";
-"windowPositionDescription" = "«Recordar última posición» restaura la ubicación anterior. «Seguir el puntero» abre la ventana cerca del puntero sin tapar el texto seleccionado. «Centrar en la pantalla del puntero» la abre en el centro del área disponible de esa pantalla.";
+"windowPositionDescription" = "«Recordar última posición» restaura la ubicación anterior. «Seguir el puntero» abre la ventana cerca del puntero sin tapar el texto seleccionado. «Centrar en la pantalla del puntero» la abre centrada horizontalmente en la parte superior del área disponible de esa pantalla.";
 "youCanTranslateUpTo20000" = "Puedes traducir hasta 20.000 caracteres a la vez.";
 "youdao.unavailable" = "El traductor de Youdao no está disponible temporalmente (error %1$@).";
 "youdaoSpeech" = "Lectura en voz alta de Youdao";

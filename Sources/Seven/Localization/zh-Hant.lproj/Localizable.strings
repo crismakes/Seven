@@ -717,7 +717,7 @@
 "window" = "視窗";
 "clearTranslationWhenOpeningWindow" = "開啟視窗時清空上次內容";
 "windowPosition" = "彈出位置";
-"windowPositionDescription" = "記住上次位置會回到上次放置處。跟隨滑鼠會在滑鼠旁開啟並避開選取文字。滑鼠所在螢幕置中會在該螢幕的可用區域中央開啟。";
+"windowPositionDescription" = "記住上次位置會回到上次放置處。跟隨滑鼠會在滑鼠旁開啟並避開選取文字。滑鼠所在螢幕置中會在該螢幕的可用區域水平置中、偏上位置開啟。";
 "youCanTranslateUpTo20000" = "單次最多翻譯 20,000 個字元。";
 "youdao.unavailable" = "有道翻譯暫時不可用（錯誤碼 %1$@）。";
 "youdaoSpeech" = "有道朗讀";

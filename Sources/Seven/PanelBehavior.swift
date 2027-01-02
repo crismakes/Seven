@@ -31,6 +31,10 @@ enum PanelGeometry {
         screenFrames.firstIndex { NSMouseInRect(point, $0, false) }
     }
 
+    static let centeredTopInsetRatio: CGFloat = 0.2
+
+    /// Centers the panel horizontally within the usable screen area and anchors its top edge
+    /// above vertical center so downward growth from translation results stays balanced.
     static func centeredFrame(size: NSSize, within visibleFrame: NSRect) -> NSRect {
         let usableFrame = visibleFrame.insetBy(
             dx: min(12, max(0, (visibleFrame.width - 1) / 2)),
@@ -38,8 +42,9 @@ enum PanelGeometry {
         )
         let width = min(size.width, usableFrame.width)
         let height = min(size.height, usableFrame.height)
-        return NSRect(x: usableFrame.midX - width / 2, y: usableFrame.midY - height / 2,
-                      width: width, height: height)
+        let desiredTop = usableFrame.maxY - usableFrame.height * centeredTopInsetRatio
+        let y = clamp(desiredTop - height, lower: usableFrame.minY, upper: usableFrame.maxY - height)
+        return NSRect(x: usableFrame.midX - width / 2, y: y, width: width, height: height)
     }
 
     /// In follow-cursor mode, expand downward and to the right from the pointer, clamping inward if it exceeds the visible screen.

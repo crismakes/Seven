@@ -717,7 +717,7 @@
 "window" = "ウィンドウ";
 "clearTranslationWhenOpeningWindow" = "ウインドウを開くときに前回の内容を消去";
 "windowPosition" = "ウィンドウの位置";
-"windowPositionDescription" = "「前回の位置を記憶」は前回の位置に戻します。「ポインタに追従」は選択したテキストを避けてポインタの近くに開きます。「ポインタのある画面の中央」はその画面の使用可能領域の中央に開きます。";
+"windowPositionDescription" = "「前回の位置を記憶」は前回の位置に戻します。「ポインタに追従」は選択したテキストを避けてポインタの近くに開きます。「ポインタのある画面の中央」はその画面の使用可能領域の左右中央、やや上寄りに開きます。";
 "youCanTranslateUpTo20000" = "一度に 20,000 文字まで翻訳できます。";
 "youdao.unavailable" = "Youdao 翻訳は一時的に利用できません（エラー %1$@）。";
 "youdaoSpeech" = "Youdao 読み上げ";
