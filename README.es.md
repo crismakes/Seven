@@ -5,7 +5,13 @@
 <h1 align="center">Seven</h1>
 
 <p align="center">
-  <strong>Una app nativa en la barra de menús de macOS para traducción con IA, anotación de capturas, gestión del portapapeles y OCR local.</strong>
+  <strong>Una app nativa gratuita y de código abierto en la barra de menús de macOS (~3,3 MB en DMG) para capturas, grabación de pantalla, OCR local, bandeja del portapapeles y traducción con IA.</strong>
+</p>
+
+<p align="center">
+  <a href="https://appseven.top">Sitio web</a> ·
+  <a href="https://github.com/crismakes/Seven/releases/latest">Descargar última versión</a> ·
+  <a href="https://github.com/crismakes/Seven/issues">Reportar error / Sugerir mejora</a>
 </p>
 
 <p align="center">
@@ -17,19 +23,35 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" /></a>
 </p>
 
-<h3 align="center"><a href="https://github.com/crismakes/Seven/releases/latest">Descargar última versión</a></h3>
-
-<p align="center">Firmada y notarizada por Apple · Actualizaciones automáticas integradas · Código abierto (MIT)</p>
-
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <strong>Español</strong>
 </p>
 
-## Filosofía
+<!-- Visual principal: reemplazar por el MP4 maestro de 25 s cuando esté grabado -->
+<p align="center">
+  <img src="Docs/assets/demo-quick-paste.gif" width="800" alt="Demostración de captura y pegado rápido de Seven" /><br />
+  <sub><b>Captura, oculta datos sensibles sin conexión y envíalo directo a tus apps o agentes de IA</b> — firmada y notarizada por Apple, escrita en Swift nativo.</sub>
+</p>
 
-Seven reúne los flujos de pantalla que ocurren juntos cada día —traducción, capturas, anotaciones, grabación de pantalla, fijado, portapapeles y OCR— en una sola herramienta nativa de macOS **ligera, limpia y contenida**. La meta no es volver las funciones más complejas, sino hacer lo más importante **más simple y natural**.
+### Instalación rápida
 
-En una era en la que la IA es cada vez más capaz, muchas funciones pesadas y complejas dejan de hacer falta. Seven se centra en capturar y organizar lo que hay en tu pantalla para que puedas llevar texto, capturas o vídeo sin esfuerzo a **otras aplicaciones o a tu AI Agent**, y apartarse en cuanto terminas.
+```sh
+brew install --cask crismakes/tap/seven
+```
+
+O descarga el `.dmg` notarizado por Apple (~3,3 MB para Apple Silicon, ~3,9 MB para Intel) desde [GitHub Releases](https://github.com/crismakes/Seven/releases/latest). Incluye actualizaciones automáticas.
+
+### Una app ligera en Swift en lugar de 4 o 5 utilidades en la barra de menús
+
+| Flujo diario | Combinación habitual en Mac | Seven (Gratis · MIT) |
+| --- | --- | --- |
+| Capturas, captura con desplazamiento y grabación MP4/GIF | CleanShot X ($29) | Integrado — captura con desplazamiento a 60fps, anotación no destructiva y anotación durante la grabación |
+| Historial del portapapeles y bandeja en el borde | Paste ($30/año) | Integrado — historial del portapapeles solo en local + bandeja en el borde estilo Tarjetas estándar y Cuerda de tender |
+| OCR sin conexión | TextSniper ($8) | Integrado — OCR local con Apple Vision, formato automático en varias columnas y códigos QR |
+| Traducción entre apps y sobre la imagen | DeepL / PopClip / apps de pago | Integrado — Traducción de Apple, Google, Youdao + diccionario inglés-chino sin conexión y BYOK con OpenAI, Claude, Gemini y DeepSeek |
+| Pantalla → entrega a AI Agent | Difuminado manual + guardar + arrastrar | **Ocultación automática sin conexión de credenciales y correos + Pegado rápido en 1 clic hacia Claude, Cursor o Terminal** |
+
+> Desarrollada en Swift y SwiftUI puros. Sin suscripciones, sin telemetría ni envío automático de fallos, y tu portapapeles y OCR permanecen en tu Mac. Seven se centra en capturar y organizar lo que hay en tu pantalla para que puedas llevar texto, capturas o vídeo sin esfuerzo a otras aplicaciones o a tu AI Agent, y apartarse en cuanto terminas.
 
 ## Funciones principales
 

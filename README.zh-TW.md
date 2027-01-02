@@ -5,7 +5,13 @@
 <h1 align="center">Seven</h1>
 
 <p align="center">
-  <strong>原生 macOS 選單列效率工具，整合 AI 翻譯、截圖標註、剪貼簿管理與本機 OCR。</strong>
+  <strong>一款免費開源的原生 macOS 選單列工具（安裝包僅 ~3.3 MB），整合截圖、錄影、離線 OCR、剪貼簿暫存架與 AI 翻譯。</strong>
+</p>
+
+<p align="center">
+  <a href="https://appseven.top">官方網站</a> ·
+  <a href="https://github.com/crismakes/Seven/releases/latest">下載最新版本</a> ·
+  <a href="https://github.com/crismakes/Seven/issues">回報問題 / 提建議</a>
 </p>
 
 <p align="center">
@@ -17,19 +23,35 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" /></a>
 </p>
 
-<h3 align="center"><a href="https://github.com/crismakes/Seven/releases/latest">下載最新版本</a></h3>
-
-<p align="center">Apple 簽名與公證 · 內建應用程式自動更新 · MIT 開源</p>
-
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <strong>繁體中文</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a>
 </p>
 
-## 設計理念
+<!-- 首屏主演示：後續新 25 秒主影片錄好後可直接替換此處 -->
+<p align="center">
+  <img src="Docs/assets/demo-quick-paste.gif" width="800" alt="Seven 截圖與快捷貼上示範" /><br />
+  <sub><b>截圖、本機離線敏感打碼，一鍵貼進常用 App 或 AI Agent</b> —— 純 Swift 原生開發，已通過 Apple 公證。</sub>
+</p>
 
-Seven 把日常高頻銜接的螢幕工作流程——翻譯、截圖、標註、錄影、釘圖、剪貼簿、OCR——放進一個**輕量、簡潔、克制**的原生 macOS 工具中。我們的方向不是把功能越做越複雜，而是把最重要的事做得**更簡潔、更順手**。
+### 快速安裝
 
-在 AI 越來越強大的時代，許多重型複雜的功能其實並不需要。Seven 專注做好螢幕資訊的擷取與整理，讓你更輕鬆地把文字、截圖或影片遞交給**其他應用程式或你的 AI Agent**，用完即走，不打擾你的專注。
+```sh
+brew install --cask crismakes/tap/seven
+```
+
+也可直接前往 [GitHub Releases](https://github.com/crismakes/Seven/releases/latest) 下載已通過 Apple 公證的 `.dmg` 安裝包（Apple Silicon ~3.3 MB，Intel ~3.9 MB），內建應用程式自動更新。
+
+### 一款輕量原生 App，替代 4–5 個選單列工具
+
+| 日常場景 | 常見 Mac 工具組合 | Seven（免費 · MIT 開源） |
+| --- | --- | --- |
+| 截圖、捲動長截圖與 MP4 / GIF 錄影 | CleanShot X ($29) | 內建 —— 60fps 捲動長截圖、無損標註、錄影中標註並匯出 MP4 / GIF |
+| 剪貼簿歷史與螢幕邊緣暫存架 | Paste ($30/年) | 內建 —— 僅存本機的剪貼簿歷史 + 標準卡片 / 晾衣架式邊緣暫存架 |
+| 本機離線 OCR | TextSniper ($8) | 內建 —— 採用 Apple Vision 離線辨識，自動多欄排版與 QR Code 辨識 |
+| 跨 App 翻譯與原圖翻譯 | DeepL / PopClip / 付費翻譯或 AI 工具 | 內建 —— Apple 翻譯、Google、有道 + 離線英漢詞典，自帶 API Key 串接 OpenAI、Claude、Gemini、DeepSeek |
+| 螢幕內容 → AI Agent 交付 | 手動打碼 + 儲存 + 切換視窗拖放 | **本機離線自動打碼敏感憑證／電子郵件 + 工具列一鍵快捷貼上至 Claude、Cursor 或終端機** |
+
+> 純 Swift / SwiftUI 原生開發，無訂閱、無遙測與當機回報，剪貼簿與 OCR 預設留在本機。Seven 專注做好螢幕資訊的擷取與整理，讓你更輕鬆地把文字、截圖或影片遞交給其他應用程式或你的 AI Agent，用完即走，不打擾你的專注。
 
 ## 核心功能
 

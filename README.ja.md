@@ -5,7 +5,13 @@
 <h1 align="center">Seven</h1>
 
 <p align="center">
-  <strong>AI翻訳・スクリーンショット注釈・クリップボード管理・オンデバイスOCRをひとつにまとめた、ネイティブ macOS メニューバーアプリ。</strong>
+  <strong>スクリーンショット、画面収録、オンデバイス OCR、クリップボード一時保管棚、AI 翻訳をひとつにまとめた無料・オープンソースのネイティブ macOS メニューバーアプリ（DMG 約 3.3 MB）。</strong>
+</p>
+
+<p align="center">
+  <a href="https://appseven.top">公式サイト</a> ·
+  <a href="https://github.com/crismakes/Seven/releases/latest">最新リリースをダウンロード</a> ·
+  <a href="https://github.com/crismakes/Seven/issues">不具合報告 / 機能リクエスト</a>
 </p>
 
 <p align="center">
@@ -17,19 +23,35 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" /></a>
 </p>
 
-<h3 align="center"><a href="https://github.com/crismakes/Seven/releases/latest">最新リリースをダウンロード</a></h3>
-
-<p align="center">Apple 署名・公証済み · アプリ内自動アップデート対応 · MIT オープンソース</p>
-
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a>
 </p>
 
-## 設計思想
+<!-- ヒーロービジュアル：25 秒のメイン MP4 収録後に差し替え予定 -->
+<p align="center">
+  <img src="Docs/assets/demo-quick-paste.gif" width="800" alt="Seven のキャプチャとクイック貼り付けのデモ" /><br />
+  <sub><b>キャプチャし、機密情報をオフラインで自動マスクして、いつものアプリや AI Agent へそのまま送信</b> —— ネイティブ Swift 製・Apple 署名・公証済み。</sub>
+</p>
 
-Seven は、翻訳、スクリーンショット、注釈、画面収録、ピン留め、クリップボード、OCR といった日常で自然につながる画面ワークフローを、**軽量・簡潔・節度ある**ネイティブ macOS ツールひとつにまとめたアプリです。機能を複雑にしていくのではなく、最も大切なことを**よりシンプルで心地よく**することを目指しています。
+### クイックインストール
 
-AI がますます強力になる時代、重く複雑な機能の多くはもはや必要ありません。Seven は画面上の情報の取得と整理に集中し、テキストやスクリーンショット、動画を**ほかのアプリや自分の AI Agent** へ手軽に手渡して、使い終わったら静かに身を引きます。
+```sh
+brew install --cask crismakes/tap/seven
+```
+
+または [GitHub Releases](https://github.com/crismakes/Seven/releases/latest) から Apple 公証済みの `.dmg`（Apple Silicon 約 3.3 MB、Intel 約 3.9 MB）をダウンロードできます。アプリ内自動アップデートに対応しています。
+
+### 4〜5 個のメニューバーツールを、軽快な Swift アプリ 1 つに
+
+| 日常のワークフロー | 定番 Mac ツールの組み合わせ | Seven（無料 · MIT） |
+| --- | --- | --- |
+| スクリーンショット・スクロールキャプチャ・MP4/GIF 収録 | CleanShot X ($29) | 内蔵 —— 60fps スクロールキャプチャ、非破壊注釈、収録中の注釈に対応 |
+| クリップボード履歴と画面端の一時保管棚 | Paste ($30/年) | 内蔵 —— ローカル完結のクリップボード履歴 + 標準カード＆物干しロープ式の一時保管棚 |
+| オフライン OCR | TextSniper ($8) | 内蔵 —— Apple Vision によるオンデバイス OCR（段組み自動整形・QR コード認識対応） |
+| アプリ横断翻訳・画像内翻訳 | DeepL / PopClip / 有料翻訳・AI ラッパー | 内蔵 —— Apple 翻訳・Google・Youdao + オフライン英中辞書、BYOK で OpenAI / Claude / Gemini / DeepSeek に対応 |
+| 画面 → AI Agent への受け渡し | 手動モザイク + 保存 + ドラッグ | **認証情報・メールアドレスのオフライン自動マスク + Claude・Cursor・ターミナルへのワンクリック クイック貼り付け** |
+
+> 純粋な Swift / SwiftUI で開発。サブスクリプションなし、テレメトリやクラッシュ自動送信なし。クリップボードと OCR はすべて Mac 上に留まります。Seven は画面上の情報の取得と整理に集中し、テキストやスクリーンショット、動画をほかのアプリや自分の AI Agent へ手軽に手渡して、使い終わったら静かに身を引きます。
 
 ## 主な機能
 
