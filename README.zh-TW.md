@@ -27,23 +27,15 @@
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <strong>繁體中文</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a>
 </p>
 
-### 快速安裝
-
-```sh
-brew install --cask crismakes/tap/seven
-```
-
-也可直接前往 [GitHub Releases](https://github.com/crismakes/Seven/releases/latest) 下載已通過 Apple 公證的 `.dmg` 安裝包（Apple Silicon ~3.3 MB，Intel ~3.9 MB），內建應用程式自動更新。
-
 ### 一款輕量原生 App，替代 4–5 個選單列工具
 
-| 日常場景 | 常見 Mac 工具組合 | Seven（免費 · MIT 開源） |
+| 日常場景 | 常見同類 Mac 工具 | Seven（免費 · MIT 開源） |
 | --- | --- | --- |
-| 截圖、捲動長截圖與 MP4 / GIF 錄影 | CleanShot X | 內建 —— 60fps 捲動長截圖、無損標註、錄影中標註並匯出 MP4 / GIF |
-| 剪貼簿歷史與螢幕邊緣暫存架 | Paste | 內建 —— 僅存本機的剪貼簿歷史 + 標準卡片 / 晾衣架式邊緣暫存架 |
-| 本機離線 OCR | TextSniper | 內建 —— 採用 Apple Vision 離線辨識，自動多欄排版與 QR Code 辨識 |
-| 跨 App 翻譯與原圖翻譯 | DeepL / PopClip / 獨立翻譯與 AI 工具 | 內建 —— Apple 翻譯、Google、有道 + 離線英漢詞典，自帶 API Key 串接 OpenAI、Claude、Gemini、DeepSeek |
-| 螢幕內容 → AI Agent 交付 | 手動打碼 + 儲存 + 切換視窗拖放 | **本機離線自動打碼敏感憑證／電子郵件 + 工具列一鍵快捷貼上至 Claude、Cursor 或終端機** |
+| 截圖、捲動長截圖與 MP4 / GIF 錄影 | CleanShot X / Shottr / Snipaste / Kap / Xnip | 內建 —— 60fps 捲動長截圖、無損標註、錄影中標註並匯出 MP4 / GIF |
+| 剪貼簿歷史與螢幕邊緣暫存架 | Paste / Maccy / PastePal / Yoink / Dropover | 內建 —— 僅存本機的剪貼簿歷史 + 標準卡片 / 晾衣架式邊緣暫存架 |
+| 本機離線 OCR | TextSniper / OwlOCR / TRex / NormCap | 內建 —— 採用 Apple Vision 離線辨識，自動多欄排版與 QR Code 辨識 |
+| 跨 App 翻譯與原圖翻譯 | DeepL / PopClip / Mate Translate / Easydict / Pot | 內建 —— Apple 翻譯、Google、有道 + 離線英漢詞典，自帶 API Key 串接 OpenAI、Claude、Gemini、DeepSeek |
+| 螢幕內容 → AI Agent 交付 | 手動打碼、儲存再切視窗貼上 | **本機離線自動打碼敏感憑證／電子郵件 + 工具列一鍵快捷貼上至 Claude、Cursor 或終端機** |
 
 ## 設計理念
 

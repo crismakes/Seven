@@ -27,23 +27,15 @@
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <strong>한국어</strong> · <a href="README.es.md">Español</a>
 </p>
 
-### 빠른 설치
-
-```sh
-brew install --cask crismakes/tap/seven
-```
-
-또는 [GitHub Releases](https://github.com/crismakes/Seven/releases/latest)에서 Apple 공증을 받은 `.dmg`(Apple Silicon 약 3.3 MB, Intel 약 3.9 MB)를 직접 다운로드할 수 있습니다. 앱 내 자동 업데이트를 지원합니다.
-
 ### 메뉴 막대 앱 4~5개를 가벼운 Swift 앱 하나로
 
-| 일상 워크플로 | 흔한 Mac 도구 조합 | Seven (무료 · MIT) |
+| 일상 워크플로 | 대표적인 Mac 도구 | Seven (무료 · MIT) |
 | --- | --- | --- |
-| 스크린샷, 스크롤 캡처 및 MP4/GIF 녹화 | CleanShot X | 기본 내장 — 60fps 스크롤 캡처, 비파괴 주석, 녹화 중 주석 지원 |
-| 클립보드 기록 및 화면 가장자리 임시 보관함 | Paste | 기본 내장 — 로컬 전용 클립보드 기록 + 기본 카드 및 빨랫줄 가장자리 임시 보관함 |
-| 오프라인 OCR | TextSniper | 기본 내장 — Apple Vision 온디바이스 OCR, 다단 레이아웃 자동 정리 및 QR 코드 인식 |
-| 앱 간 번역 및 이미지 내 번역 | DeepL / PopClip / 독립 번역·AI 도구 | 기본 내장 — Apple 번역, Google, Youdao + 오프라인 영중 사전, BYOK로 OpenAI, Claude, Gemini, DeepSeek 연결 |
-| 화면 → AI Agent 전달 | 수동 모자이크 + 저장 + 드래그 | **자격 증명·이메일 오프라인 자동 가리기 + Claude, Cursor, 터미널로 원클릭 빠른 붙여넣기** |
+| 스크린샷, 스크롤 캡처 및 MP4/GIF 녹화 | CleanShot X / Shottr / Snipaste / Kap / Xnip | 기본 내장 — 60fps 스크롤 캡처, 비파괴 주석, 녹화 중 주석 지원 |
+| 클립보드 기록 및 화면 가장자리 임시 보관함 | Paste / Maccy / PastePal / Yoink / Dropover | 기본 내장 — 로컬 전용 클립보드 기록 + 기본 카드 및 빨랫줄 가장자리 임시 보관함 |
+| 오프라인 OCR | TextSniper / OwlOCR / TRex / NormCap | 기본 내장 — Apple Vision 온디바이스 OCR, 다단 레이아웃 자동 정리 및 QR 코드 인식 |
+| 앱 간 번역 및 이미지 내 번역 | DeepL / PopClip / Mate Translate / Easydict / Pot | 기본 내장 — Apple 번역, Google, Youdao + 오프라인 영중 사전, BYOK로 OpenAI, Claude, Gemini, DeepSeek 연결 |
+| 화면 → AI Agent 전달 | 수동 가리기·저장 후 창 전환해 붙여넣기 | **자격 증명·이메일 오프라인 자동 가리기 + Claude, Cursor, 터미널로 원클릭 빠른 붙여넣기** |
 
 ## 설계 철학
 

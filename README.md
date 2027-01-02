@@ -27,23 +27,15 @@
   <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a>
 </p>
 
-### Quick Install
-
-```sh
-brew install --cask crismakes/tap/seven
-```
-
-Or download the Apple-notarized `.dmg` (~3.3 MB for Apple Silicon, ~3.9 MB for Intel) from [GitHub Releases](https://github.com/crismakes/Seven/releases/latest). Auto-updates included.
-
 ### One lightweight Swift app instead of 4–5 menu bar tools
 
-| Everyday workflow | Typical Mac stack | Seven (Free · MIT) |
+| Everyday workflow | Common Mac tools | Seven (Free · MIT) |
 | --- | --- | --- |
-| Screenshots, scrolling capture &amp; MP4/GIF recording | CleanShot X | Built in — 60fps scrolling capture, non-destructive annotations, annotate while recording |
-| Clipboard history &amp; screen-edge shelf | Paste | Built in — local-only clipboard history + Standard &amp; Clothesline edge shelf |
-| Offline OCR | TextSniper | Built in — on-device Apple Vision OCR with multi-column layout |
-| Cross-app &amp; in-place image translation | DeepL / PopClip / standalone AI tools | Built in — Apple, Google, Youdao + BYOK OpenAI, Claude, Gemini, DeepSeek |
-| Screen → AI Agent handoff | Manual blur + save + drag | **Offline auto-redaction of credentials/emails + 1-click Quick Paste to Claude, Cursor, or Terminal** |
+| Screenshots, scrolling capture &amp; MP4/GIF recording | CleanShot X / Shottr / Snipaste / Kap / Xnip | Built in — 60fps scrolling capture, non-destructive annotations, annotate while recording |
+| Clipboard history &amp; screen-edge shelf | Paste / Maccy / PastePal / Yoink / Dropover | Built in — local-only clipboard history + Standard &amp; Clothesline edge shelf |
+| Offline OCR | TextSniper / OwlOCR / TRex / NormCap | Built in — on-device Apple Vision OCR with multi-column layout |
+| Cross-app &amp; in-place image translation | DeepL / PopClip / Mate Translate / Easydict / Pot | Built in — Apple, Google, Youdao + BYOK OpenAI, Claude, Gemini, DeepSeek |
+| Screen → AI Agent handoff | Manual blur, save, and switch windows | **Offline auto-redaction of credentials/emails + 1-click Quick Paste to Claude, Cursor, or Terminal** |
 
 ## Philosophy
 
