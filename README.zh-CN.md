@@ -27,12 +27,6 @@
   <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a>
 </p>
 
-<!-- 首屏主演示：后续新 25 秒主视频录好后可直接替换此处 -->
-<p align="center">
-  <img src="Docs/assets/demo-quick-paste.gif" width="800" alt="Seven 截图与快捷粘贴演示" /><br />
-  <sub><b>截图、本机离线敏感打码，一键贴进常用应用或 AI Agent</b> —— 纯 Swift 原生开发，已通过 Apple 公证。</sub>
-</p>
-
 ### 快速安装
 
 ```sh
@@ -45,13 +39,17 @@ brew install --cask crismakes/tap/seven
 
 | 日常场景 | 常见 Mac 工具组合 | Seven（免费 · MIT 开源） |
 | --- | --- | --- |
-| 截图、滚动长截图与录屏 | CleanShot X ($29) / iShot / Snipaste | 内置 —— 60fps 滚动长截图、无损标注、录中标注并导出 MP4 / GIF |
-| 剪贴板历史与边缘暂存架 | Paste ($30/年) / 独立剪贴板工具 | 内置 —— 仅存本机的剪贴板历史 + 标准卡片 / 晾衣架式边缘暂存架 |
-| 本机离线 OCR | TextSniper ($8) / 付费识字工具 | 内置 —— 基于 Apple Vision 离线识字，自动多栏排版与二维码识别 |
-| 划词翻译与原图翻译 | Bob / 各类付费翻译与 AI 套壳 | 内置 —— Apple / Google / 有道 + 离线词典，自带 Key 接 OpenAI / Claude / Gemini / DeepSeek |
+| 截图、滚动长截图与录屏 | CleanShot X / iShot / Snipaste | 内置 —— 60fps 滚动长截图、无损标注、录中标注并导出 MP4 / GIF |
+| 剪贴板历史与边缘暂存架 | Paste / 独立剪贴板工具 | 内置 —— 仅存本机的剪贴板历史 + 标准卡片 / 晾衣架式边缘暂存架 |
+| 本机离线 OCR | TextSniper / 独立识字工具 | 内置 —— 基于 Apple Vision 离线识字，自动多栏排版与二维码识别 |
+| 划词翻译与原图翻译 | Bob / 各类翻译与 AI 工具 | 内置 —— Apple / Google / 有道 + 离线词典，自带 Key 接 OpenAI / Claude / Gemini / DeepSeek |
 | 屏幕内容 → AI Agent 交付 | 手动打码 + 保存 + 切窗口拖拽 | **本机离线自动打码敏感凭据/邮箱 + 工具栏一键 Quick Paste 贴进 Claude / Cursor / 终端** |
 
-> 纯 Swift / SwiftUI 原生开发，无订阅、无遥测与崩溃上报，剪贴板与 OCR 默认留在本地。Seven 专注做好屏幕信息的采集与整理，让你更轻松地把文字、截图或视频递交给其他应用或你的 AI Agent，用完即走，不打扰你的专注。
+## 设计理念
+
+Seven 把日常高频衔接的屏幕工作流——翻译、截图、标注、录屏、钉图、剪贴板、OCR——放进一个**轻量、简洁、克制**的原生 macOS 工具中。我们的方向不是把功能越做越复杂，而是把最重要的事做得**更简洁、更顺手**。
+
+在 AI 越来越强大的时代，许多重型复杂的功能其实并不需要。Seven 专注做好屏幕信息的采集与整理，让你更轻松地把文字、截图或视频递交给**其他应用或你的 AI Agent**，用完即走，不打扰你的专注。
 
 ## 核心功能
 

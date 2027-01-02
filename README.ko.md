@@ -27,12 +27,6 @@
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <strong>한국어</strong> · <a href="README.es.md">Español</a>
 </p>
 
-<!-- 히어로 비주얼: 25초 메인 MP4 녹화 완료 후 교체 예정 -->
-<p align="center">
-  <img src="Docs/assets/demo-quick-paste.gif" width="800" alt="Seven 캡처 및 빠른 붙여넣기 데모" /><br />
-  <sub><b>캡처하고, 민감 정보를 오프라인에서 자동 가림 처리한 뒤, 자주 쓰는 앱이나 AI Agent로 바로 전송</b> — 네이티브 Swift 개발, Apple 서명 및 공증 완료.</sub>
-</p>
-
 ### 빠른 설치
 
 ```sh
@@ -45,13 +39,17 @@ brew install --cask crismakes/tap/seven
 
 | 일상 워크플로 | 흔한 Mac 도구 조합 | Seven (무료 · MIT) |
 | --- | --- | --- |
-| 스크린샷, 스크롤 캡처 및 MP4/GIF 녹화 | CleanShot X ($29) | 기본 내장 — 60fps 스크롤 캡처, 비파괴 주석, 녹화 중 주석 지원 |
-| 클립보드 기록 및 화면 가장자리 임시 보관함 | Paste ($30/년) | 기본 내장 — 로컬 전용 클립보드 기록 + 기본 카드 및 빨랫줄 가장자리 임시 보관함 |
-| 오프라인 OCR | TextSniper ($8) | 기본 내장 — Apple Vision 온디바이스 OCR, 다단 레이아웃 자동 정리 및 QR 코드 인식 |
-| 앱 간 번역 및 이미지 내 번역 | DeepL / PopClip / 유료 번역·AI 앱 | 기본 내장 — Apple 번역, Google, Youdao + 오프라인 영중 사전, BYOK로 OpenAI, Claude, Gemini, DeepSeek 연결 |
+| 스크린샷, 스크롤 캡처 및 MP4/GIF 녹화 | CleanShot X | 기본 내장 — 60fps 스크롤 캡처, 비파괴 주석, 녹화 중 주석 지원 |
+| 클립보드 기록 및 화면 가장자리 임시 보관함 | Paste | 기본 내장 — 로컬 전용 클립보드 기록 + 기본 카드 및 빨랫줄 가장자리 임시 보관함 |
+| 오프라인 OCR | TextSniper | 기본 내장 — Apple Vision 온디바이스 OCR, 다단 레이아웃 자동 정리 및 QR 코드 인식 |
+| 앱 간 번역 및 이미지 내 번역 | DeepL / PopClip / 독립 번역·AI 도구 | 기본 내장 — Apple 번역, Google, Youdao + 오프라인 영중 사전, BYOK로 OpenAI, Claude, Gemini, DeepSeek 연결 |
 | 화면 → AI Agent 전달 | 수동 모자이크 + 저장 + 드래그 | **자격 증명·이메일 오프라인 자동 가리기 + Claude, Cursor, 터미널로 원클릭 빠른 붙여넣기** |
 
-> 순수 Swift &amp; SwiftUI로 개발했습니다. 구독 없음, 텔레메트리나 충돌 로그 자동 업로드 없음, 클립보드와 OCR은 Mac 안에만 머뭅니다. Seven은 화면 정보의 수집과 정리에 집중해 텍스트, 스크린샷, 영상을 다른 앱이나 자신의 AI Agent로 손쉽게 넘기고, 할 일을 마치면 조용히 물러납니다.
+## 설계 철학
+
+Seven은 번역, 스크린샷, 주석, 화면 녹화, 화면 고정, 클립보드, OCR처럼 일상에서 자주 이어지는 화면 워크플로를 **가볍고 간결하며 절제된** 네이티브 macOS 도구 하나에 담았습니다. 기능을 점점 더 복잡하게 만드는 것이 아니라, 가장 중요한 일을 **더 간결하고 손에 익게** 만드는 것이 목표입니다.
+
+AI가 점점 더 강력해지는 시대에 무겁고 복잡한 기능의 상당수는 더 이상 필요하지 않습니다. Seven은 화면 정보의 수집과 정리에 집중해 텍스트, 스크린샷, 영상을 **다른 앱이나 자신의 AI Agent**로 손쉽게 넘기고, 할 일을 마치면 조용히 물러납니다.
 
 ## 주요 기능
 

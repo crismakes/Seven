@@ -27,12 +27,6 @@
   <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a>
 </p>
 
-<!-- Hero visual: swap with the 25s master MP4 once recorded -->
-<p align="center">
-  <img src="Docs/assets/demo-quick-paste.gif" width="800" alt="Seven quick capture and paste workflow" /><br />
-  <sub><b>Capture, auto-redact secrets offline, and send straight to your apps or AI agents</b> — signed &amp; notarized by Apple, built in native Swift.</sub>
-</p>
-
 ### Quick Install
 
 ```sh
@@ -45,13 +39,17 @@ Or download the Apple-notarized `.dmg` (~3.3 MB for Apple Silicon, ~3.9 MB for I
 
 | Everyday workflow | Typical Mac stack | Seven (Free · MIT) |
 | --- | --- | --- |
-| Screenshots, scrolling capture &amp; MP4/GIF recording | CleanShot X ($29) | Built in — 60fps scrolling capture, non-destructive annotations, annotate while recording |
-| Clipboard history &amp; screen-edge shelf | Paste ($30/yr) | Built in — local-only clipboard history + Standard &amp; Clothesline edge shelf |
-| Offline OCR | TextSniper ($8) | Built in — on-device Apple Vision OCR with multi-column layout |
-| Cross-app &amp; in-place image translation | DeepL / PopClip / paid wrappers | Built in — Apple, Google, Youdao + BYOK OpenAI, Claude, Gemini, DeepSeek |
+| Screenshots, scrolling capture &amp; MP4/GIF recording | CleanShot X | Built in — 60fps scrolling capture, non-destructive annotations, annotate while recording |
+| Clipboard history &amp; screen-edge shelf | Paste | Built in — local-only clipboard history + Standard &amp; Clothesline edge shelf |
+| Offline OCR | TextSniper | Built in — on-device Apple Vision OCR with multi-column layout |
+| Cross-app &amp; in-place image translation | DeepL / PopClip / standalone AI tools | Built in — Apple, Google, Youdao + BYOK OpenAI, Claude, Gemini, DeepSeek |
 | Screen → AI Agent handoff | Manual blur + save + drag | **Offline auto-redaction of credentials/emails + 1-click Quick Paste to Claude, Cursor, or Terminal** |
 
-> Built in pure Swift &amp; SwiftUI. No subscriptions, no telemetry or crash uploads, and your clipboard &amp; OCR stay on your Mac. Seven focuses on capturing and organizing what is on your screen so you can hand text, screenshots, or video smoothly to other apps or your AI Agent, then get out of your way.
+## Philosophy
+
+Seven brings the everyday screen workflows that naturally connect—translation, screenshots, annotations, screen recording, pinning, clipboard, and OCR—into one **lightweight, clean, and restrained** native macOS app. The goal is not to make features more complex, but to make the most important ones **simpler and more effortless**.
+
+As AI grows more capable, many heavy, complex features are no longer needed. Seven focuses on capturing and organizing what is on your screen so you can hand text, screenshots, or video smoothly to **other apps or your AI Agent**, then get out of your way.
 
 ## Features
 
